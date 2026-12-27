@@ -1,13 +1,7 @@
-# Hi, I'm Lucas
+# Lucas Lammer
 
-I run QSYS, a small software company in Vienna.
+I founded [QSYS](https://qsystems.at/) in Vienna in 2026 because I want Europe to lead in software and engineering. We are currently developing camera-based 3D reconstruction for industrial measurement and inspection, targeting millimetre-level accuracy.
 
-I like the bugs nobody sees in a quick test: a service that never comes back after a restart, or a program that runs fine for a week and then stops. I look for the cause, write a fix and test it.
+My research interests lie in software reliability and security. I'm currently testing [Eclipse S-CORE](https://github.com/eclipse-score), an open-source automotive software platform, and exploring how AI models trained with verifiable rewards could improve software engineering and security.
 
-Right now I'm testing [Eclipse S-CORE](https://github.com/eclipse-score), the open source software platform for cars. I want European cars to have the best software in the world.
-
-Apple credited me for [CVE-2026-112559](https://support.apple.com/en-us/149230), a security bug in iOS (shared credit).
-
-I use AI tools to search, code and test, and I say so in my pull requests.
-
-Website: [qsystems.at](https://qsystems.at)
+Apple credited me for [CVE-2026-112559](https://support.apple.com/en-us/149230).
